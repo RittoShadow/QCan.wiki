@@ -4,7 +4,7 @@ We denote the graphs that represent SPARQL queries as r-graphs. These are direct
 
 This class contains a field that is an instance of ARQ's Graph.
 
-These r-graphs are constructed in a bottom-up fashion. For instance, if we have a query:
+These r-graphs are constructed in a bottom-up fashion by the `RGraphBuilder` class. For instance, if we have a query:
 
 ``` 
 (union
@@ -39,5 +39,9 @@ If you wish to extend this class, most operators follow this template:
     this.root = root;
  }
 ```
+
+Note:
+
+`CommonNodes` is a class that contains static instances of all IRI nodes that are used repeatedly used in r-graphs such as: `:type`, `:arg`, etc.
 
 
