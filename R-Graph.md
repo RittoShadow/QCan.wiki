@@ -40,6 +40,8 @@ If you wish to extend this class, most operators follow this template:
  }
 ```
 
+
+
 Note:
 
 `CommonNodes` is a class that contains static instances of all IRI nodes that are used repeatedly used in r-graphs such as: `:type`, `:arg`, etc.
