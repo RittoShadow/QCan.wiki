@@ -14,7 +14,7 @@ Developed as part of a master's thesis. Extended as part of a doctorate.
 
 An explanation of the algorithms used, and results of our experiments on monotone SPARQL queries can be found [here](https://aidanhogan.com/qcan/extended.pdf).
 
-We are currently working on expanding the scope of the software. Our progress is described [here] (http://www.semantic-web-journal.net/content/semantics-and-canonicalisation-sparql-11)
+We are currently working on expanding the scope of the software. Our progress is described [here](http://www.semantic-web-journal.net/content/semantics-and-canonicalisation-sparql-11).
 
 # Using this software
 
